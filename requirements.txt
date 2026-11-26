@@ -1,0 +1,3 @@
+# LARPER has no third-party runtime dependencies.
+# Everything used is Python standard library (stdlib only).
+# Intentionally empty so `pip install -r requirements.txt` is a safe no-op.
